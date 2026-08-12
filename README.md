@@ -31,4 +31,4 @@ An interactive Power BI dashboard that delivers real-time and forecasted weather
 Weather data was pulled via API calls from a weather data provider, with Power Query used to merge and clean the data across all tracked locations before modeling.
 
 ## 🖼️ Preview
-![Weather Dashboard Preview](./Dashboard_screenshot.png)
+![Weather Dashboard Preview](https://github.com/Sornika/Weather-Dashboard/blob/main/Dashboard%20screenshot.png)
